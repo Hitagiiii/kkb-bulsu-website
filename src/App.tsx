@@ -12,6 +12,7 @@ import Documents from './pages/Documents'
 import Events from './pages/Events'
 import VerseOfTheDay from './pages/VerseOfTheDay'
 import Finance from './pages/Finance'
+import FinanceRecords from './pages/FinanceRecords'
 import Deactivated from './pages/Deactivated'
 import ForgotPassword from './pages/ForgotPassword'
 import Login from './pages/Login'
@@ -68,6 +69,7 @@ export default function App() {
               <Route element={<RequireAuth onlyRole="treasurer" />}>
                 <Route path="merch/manage" element={<MerchManage />} />
                 <Route path="finance" element={<Finance />} />
+                <Route path="finance/records" element={<FinanceRecords />} />
                 <Route path="finance/:budgetId" element={<BudgetDetail />} />
               </Route>
 

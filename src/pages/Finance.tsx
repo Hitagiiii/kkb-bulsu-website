@@ -189,6 +189,7 @@ export default function Finance() {
         subtitle="AY 2026–2027 · Budgets, expenses and receipts, grouped into folders."
         action={canEdit ? (
           <div className="flex flex-wrap items-center gap-2 rounded-md border border-border bg-surface p-2">
+            <Link to="/finance/records" className={subtleButtonClass + ' min-h-11'}>Records workspace</Link>
             <button type="button" onClick={() => setPanel(panel === 'folder' ? null : 'folder')} className={subtleButtonClass + ' min-h-11'}>
               <FolderIcon size={16} className="mr-2" /> New folder
             </button>
